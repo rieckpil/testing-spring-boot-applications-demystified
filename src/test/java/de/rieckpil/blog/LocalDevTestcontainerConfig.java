@@ -11,7 +11,7 @@ public class LocalDevTestcontainerConfig {
   @Bean
   @ServiceConnection
   static PostgreSQLContainer postgres() {
-    return new PostgreSQLContainer("postgres:16-alpine")
+    return new PostgreSQLContainer("postgres:19-alpine")
         .withDatabaseName("testdb")
         .withUsername("test")
         .withPassword("test")

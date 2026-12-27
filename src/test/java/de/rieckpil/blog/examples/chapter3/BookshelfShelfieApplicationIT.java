@@ -38,7 +38,7 @@ class BookshelfShelfieApplicationIT {
 
   @Container @ServiceConnection
   static PostgreSQLContainer postgres =
-      new PostgreSQLContainer("postgres:16-alpine")
+      new PostgreSQLContainer("postgres:19-alpine")
           .withDatabaseName("testdb")
           .withUsername("test")
           .withPassword("test");
